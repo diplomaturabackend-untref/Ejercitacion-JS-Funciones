@@ -1,0 +1,20 @@
+{
+  "name": "ejercitacion-js-funciones",
+  "version": "1.0.0",
+  "description": "Ejercicios de práctica de JavaScript enfocados en funciones",
+  "main": "test.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "javascript",
+    "funciones",
+    "ejercicios",
+    "práctica"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "assert": "^2.0.0"
+  }
+} 
